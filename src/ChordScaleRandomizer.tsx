@@ -640,7 +640,7 @@ const ChordScaleRandomizer: React.FC = () => {
     let maxCorrelation = 0;
     let bestPeriod = 0;
 
-    const minPeriod = Math.floor(sampleRate / 800); // ~800 Hz max
+    const minPeriod = Math.floor(sampleRate / 2000); // ~2000 Hz max (supports high frets)
     const maxPeriod = Math.floor(sampleRate / 80); // ~80 Hz min
 
     for (let period = minPeriod; period < maxPeriod; period++) {
